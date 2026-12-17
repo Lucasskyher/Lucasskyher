@@ -1,7 +1,7 @@
 ## 🏠 Bem vindo ao Meu Perfil! Sou o Lucas Pinheiro.
 
 - 💻 Atualmente cursando Sistemas de Informação (8º período).
-- 📚 Estudando JavaScript, TypeScript e Angular.
+- 📚 Em busca de oportunidade de estágio na área de TI.
 
 
 ## 🛠️ Conhecimentos Adquiridos
